@@ -1,0 +1,7 @@
+comparison,mean,ci_low,ci_high,source_cell,evidence
+all_marker_minus_awesome_f1,0.03690516733386936,0.032279591248442825,0.04154632863756071,153,parsed saved stdout; not recomputed
+shared_marker_minus_awesome_f1,0.02932913903174326,0.023324805773902106,0.03499074973391089,153,parsed saved stdout; not recomputed
+all_marker_minus_awesome_precision,-0.003230835432923925,-0.006498498606105759,-0.00036333668582739316,153,parsed saved stdout; not recomputed
+shared_marker_minus_awesome_precision,0.0024338272013826176,-0.0006983657962782129,0.005627532067640541,153,parsed saved stdout; not recomputed
+all_marker_minus_source_f1,-0.008392472287857257,-0.01136304056703106,-0.005365068028905327,153,parsed saved stdout; not recomputed
+shared_marker_minus_source_f1,-0.01972016652945372,-0.02367017844464912,-0.015476327911777298,153,parsed saved stdout; not recomputed

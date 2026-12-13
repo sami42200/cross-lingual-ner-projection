@@ -1,0 +1,159 @@
+cell,type,stages,execution_count,outputs,source,syntax,opening
+1,code,1,1,41,archive/cells/cell_001.py,python_syntax_parses,
+2,code,,2,36,archive/cells/cell_002.py,python_syntax_parses,
+3,code,,3,31,archive/cells/cell_003.py,python_syntax_parses,
+4,code,,4,14,archive/cells/cell_004.py,python_syntax_parses,
+5,code,1,6,25,archive/cells/cell_005.py,python_syntax_parses,
+6,code,5,7,11,archive/cells/cell_006.py,python_syntax_parses,
+7,code,1,8,23,archive/cells/cell_007.py,python_syntax_parses,
+8,code,,,0,archive/cells/cell_008.py,python_syntax_parses,
+9,code,,,0,archive/cells/cell_009.py,python_syntax_parses,
+10,code,7,9,100,archive/cells/cell_010.py,python_syntax_parses,
+11,code,,10,129,archive/cells/cell_011.py,python_syntax_parses,
+12,code,,12,109,archive/cells/cell_012.py,python_syntax_parses,
+13,code,10,13,32,archive/cells/cell_013.py,python_syntax_parses,
+14,code,1,14,1,archive/cells/cell_014.py,python_syntax_parses,
+15,code,,17,2,archive/cells/cell_015.py,python_syntax_parses,
+16,code,,15,2,archive/cells/cell_016.py,not_standalone_python_or_ipython_syntax,
+17,code,,18,1,archive/cells/cell_017.py,not_standalone_python_or_ipython_syntax,%pip install -q --force-reinstall --no-deps huggingface-hub==0.36.0
+18,code,1,19,2,archive/cells/cell_018.py,python_syntax_parses,import json
+19,code,,20,1,archive/cells/cell_019.py,python_syntax_parses,from pathlib import Path
+20,code,"11A,1",21,5,archive/cells/cell_020.py,python_syntax_parses,
+21,code,11A,22,9,archive/cells/cell_021.py,python_syntax_parses,
+22,code,"11B,10,1",23,1,archive/cells/cell_022.py,python_syntax_parses,
+23,code,"11C,1",24,14,archive/cells/cell_023.py,python_syntax_parses,
+24,code,"11D,1",25,1,archive/cells/cell_024.py,python_syntax_parses,
+25,code,"12A,1",26,6,archive/cells/cell_025.py,python_syntax_parses,
+26,code,"12B,12A,2,9",27,1,archive/cells/cell_026.py,python_syntax_parses,
+27,code,12B,28,39,archive/cells/cell_027.py,python_syntax_parses,
+28,code,"12B,1",,0,archive/cells/cell_028.py,python_syntax_parses,
+29,code,"12B,1",29,32,archive/cells/cell_029.py,python_syntax_parses,
+30,code,12B,30,57,archive/cells/cell_030.py,python_syntax_parses,
+31,code,"12B,12A,9",,32,archive/cells/cell_031.py,python_syntax_parses,
+32,code,"12C,12B,11A",32,14,archive/cells/cell_032.py,python_syntax_parses,
+33,code,"13,12A,12C",33,1,archive/cells/cell_033.py,python_syntax_parses,
+34,code,"14,13,1",34,1,archive/cells/cell_034.py,python_syntax_parses,
+35,code,"15,10",35,6,archive/cells/cell_035.py,python_syntax_parses,
+36,code,"15,12C,13",37,1,archive/cells/cell_036.py,python_syntax_parses,
+37,code,"12c,13",38,1,archive/cells/cell_037.py,python_syntax_parses,
+38,code,"1,13,12a,12c,11a",39,1,archive/cells/cell_038.py,python_syntax_parses,from pathlib import Path
+39,code,"16A,1",40,2,archive/cells/cell_039.py,python_syntax_parses,# STAGE 16A — FOUR-LANGUAGE PILOT DATA PREPARATION
+40,code,"16B,16A",41,39,archive/cells/cell_040.py,python_syntax_parses,# STAGE 16B — NLLB TRANSLATION CACHE FOR 12 DIRECTED DEV EDGES
+41,code,"16C,16B",42,30,archive/cells/cell_041.py,python_syntax_parses,# STAGE 16C — MULTILINGUAL GLiNER PIVOT NER CACHE
+42,code,16D,44,2,archive/cells/cell_042.py,python_syntax_parses,# STAGE 16D — CORRECTED ALIGNMENT INPUTS
+43,code,1,45,1,archive/cells/cell_043.py,python_syntax_parses,"# EMERGENCY CHECKPOINT — PACKAGE, VERIFY, AND UPLOAD PRIVATELY"
+44,code,,46,1,archive/cells/cell_044.py,python_syntax_parses,import subprocess
+45,code,"16E,1",47,6,archive/cells/cell_045.py,python_syntax_parses,# STAGE 16E — RESTORE IF NEEDED + OFFICIAL AWESOME-ALIGN BASELINE
+46,code,"16F,16D",48,2,archive/cells/cell_046.py,python_syntax_parses,# STAGE 16F — PROJECT PIVOT ENTITIES TO SOURCE TOKENS
+47,code,16G,49,9,archive/cells/cell_047.py,python_syntax_parses,"# STAGE 16G — EXACT NAMETAG3 SOURCE NER, FOUR LANGUAGES"
+48,code,16H,50,2,archive/cells/cell_048.py,python_syntax_parses,# STAGE 16H — DIRECTED ADDRESSABLE-ERROR PILOT
+49,code,16I,51,4,archive/cells/cell_049.py,python_syntax_parses,# STAGE 16I — DEVELOPMENT UNCERTAINTY AND ASYMMETRY AUDIT
+50,code,16J,52,2,archive/cells/cell_050.py,python_syntax_parses,# STAGE 16J — BLINDED SOURCE AND PROJECTION REVIEW PACKETS
+51,code,"16K,16J,1,16d",53,5,archive/cells/cell_051.py,python_syntax_parses,# STAGE 16K — Verify and back up all work through Stage 16J
+52,code,,54,2,archive/cells/cell_052.py,python_syntax_parses,from pathlib import Path
+53,code,,55,1,archive/cells/cell_053.py,python_syntax_parses,from pathlib import Path
+54,code,,56,1,archive/cells/cell_054.py,python_syntax_parses,from pathlib import Path
+55,code,,57,1,archive/cells/cell_055.py,python_syntax_parses,import subprocess
+56,code,,58,1,archive/cells/cell_056.py,python_syntax_parses,from pathlib import Path
+57,code,16L,59,1,archive/cells/cell_057.py,python_syntax_parses,# STAGE 16L — Inspect pilot cache structure for the next analysis
+58,code,"16M,16c",60,1,archive/cells/cell_058.py,python_syntax_parses,# STAGE 16M — Inspect one real edge record from each saved cache
+59,code,"16N,16i",61,1,archive/cells/cell_059.py,python_syntax_parses,# STAGE 16N — Development signal and true-positive harm diagnostic
+60,code,"16O,16i",62,1,archive/cells/cell_060.py,python_syntax_parses,# STAGE 16O — Development recall and F1 tradeoff
+61,code,16P,63,1,archive/cells/cell_061.py,python_syntax_parses,# STAGE 16P — Inspect cached decisions for 2-of-3 and 3-of-3 voting
+62,code,"16Q,16i",64,2,archive/cells/cell_062.py,python_syntax_parses,# STAGE 16Q — Cached multi-pivot voting on DEVELOPMENT only
+63,code,"16R,16q",65,3,archive/cells/cell_063.py,python_syntax_parses,# STAGE 16R — Paired bootstrap for cached K-of-3 voting
+64,code,"16S,16q",66,1,archive/cells/cell_064.py,python_syntax_parses,# STAGE 16S — Blinded review of unanimous deletion cases
+65,code,"16T,16S,1,16n",67,5,archive/cells/cell_065.py,python_syntax_parses,# STAGE 16T — Private checkpoint through Stage 16S
+66,code,16s,68,1,archive/cells/cell_066.py,python_syntax_parses,from pathlib import Path
+67,code,17A,69,2,archive/cells/cell_067.py,python_syntax_parses,# STAGE 17A — Audit official UNER-PUD repository inventory
+68,code,"17B,1,17a",70,2,archive/cells/cell_068.py,python_syntax_parses,# STAGE 17B — Parallel sentence-ID coverage audit; no gold evaluation
+69,code,"17C,1,17a,17b",71,2,archive/cells/cell_069.py,python_syntax_parses,# STAGE 17C — Diagnose incompatible PUD sentence-ID schemes
+70,code,"17D,17a,17b",72,2,archive/cells/cell_070.py,python_syntax_parses,# STAGE 17D — Verify batch-ID → canonical PUD-ID mapping by token content
+71,code,"17E,1,17b,17c,17d",73,2,archive/cells/cell_071.py,python_syntax_parses,# STAGE 17E — Verify full PUD crosswalk with an English UD anchor
+72,code,"17F,1,17c",74,1,archive/cells/cell_072.py,python_syntax_parses,# STAGE 17F — Diagnose the English UD/UNER anchor mismatch
+73,code,"17G,1,17a,17b",75,2,archive/cells/cell_073.py,python_syntax_parses,# STAGE 17G — Find a common UD release matching four UNER files
+74,code,"17H,1,17a",76,2,archive/cells/cell_074.py,python_syntax_parses,# STAGE 17H — Content-verified ten-language DEVELOPMENT ID crosswalk
+75,code,"17I,1,17a,17b",77,2,archive/cells/cell_075.py,python_syntax_parses,# STAGE 17I — Prepare ten-language DEVELOPMENT corpora
+76,code,"17J,17i",78,7,archive/cells/cell_076.py,python_syntax_parses,"# STAGE 17J — NameTag3 capability smoke test, six new languages"
+77,code,17K,79,7,archive/cells/cell_077.py,python_syntax_parses,# STAGE 17K — Complete source NameTag3 predictions on development
+78,code,"17L,17K,1,17h,17i",80,5,archive/cells/cell_078.py,python_syntax_parses,# STAGE 17L — Private checkpoint through Stage 17K
+79,code,"17M,16b",81,1,archive/cells/cell_079.py,python_syntax_parses,# STAGE 17M — Audit NLLB settings and plan the 78 missing edges
+80,code,17N,82,1,archive/cells/cell_080.py,python_syntax_parses,# STAGE 17N — Inspect exact translation and pivot-NER record formats
+81,code,"17O,16b",83,7,archive/cells/cell_081.py,python_syntax_parses,# STAGE 17O — Reproduce the 12 pilot translation caches
+82,code,17P,84,14,archive/cells/cell_082.py,python_syntax_parses,"# STAGE 17P — 39,000 pinned NLLB development translations"
+83,code,17P,87,5,archive/cells/cell_083.py,python_syntax_parses,# Corrected Stage 17P recovery.
+84,code,17P,,13,archive/cells/cell_084.py,python_syntax_parses,# Fix the Python scope error in the previously patched Stage 17P cell.
+85,code,17P,,0,archive/cells/cell_085.py,python_syntax_parses,# Fix the Python scope error in the previously patched Stage 17P cell.
+86,code,17P,,0,archive/cells/cell_086.py,python_syntax_parses,# Fix the Python scope error in the previously patched Stage 17P cell.
+87,code,17P,91,60,archive/cells/cell_087.py,python_syntax_parses,# Fix the Python scope error in the previously patched Stage 17P cell.
+88,code,"17P,17p",92,98,archive/cells/cell_088.py,python_syntax_parses,# STAGE 17P — resume after Kaggle's temporary checkpoint-download 404.
+89,code,17p,93,1,archive/cells/cell_089.py,python_syntax_parses,from pathlib import Path
+90,code,"17R,17Q",2,1,archive/cells/cell_090.py,python_syntax_parses,# ================================================================
+91,code,"17Q,17K,17P",3,2,archive/cells/cell_091.py,python_syntax_parses,# ================================================================
+92,code,"17Q,17P",4,16,archive/cells/cell_092.py,python_syntax_parses,# STAGE 17Q RESTORE REPAIR + RESUME
+93,code,17Q,4,1,archive/cells/cell_093.py,python_syntax_parses,# Stage 17Q continuation — no model reload or dataset download.
+94,code,"17Q,17P,17q",5,169,archive/cells/cell_094.py,python_syntax_parses,# Repair and run the ORIGINAL Stage 17Q cell in this Kaggle notebook.
+95,code,"17R,17q",6,5,archive/cells/cell_095.py,python_syntax_parses,# RUN STAGE 17R AND VERIFY ITS FINAL REMOTE CHECKPOINT
+96,code,"17R,17r",7,7,archive/cells/cell_096.py,python_syntax_parses,# Fix the overly narrow model-name guard and run all of Stage 17R.
+97,code,"17R,17r",8,9,archive/cells/cell_097.py,python_syntax_parses,# STAGE 17R MODEL-LOADER REPAIR + FULL ALIGNMENT RUN
+98,code,"17R,17r",9,7,archive/cells/cell_098.py,python_syntax_parses,"# STAGE 17R — preserve frozen config, add model provenance,"
+99,code,"17R,16E,17r",10,2,archive/cells/cell_099.py,python_syntax_parses,"# STAGE 17R — exact Stage 16E reproduction, then 78 new edges."
+100,code,17r2,11,1,archive/cells/cell_100.py,python_syntax_parses,from pathlib import Path
+101,code,"17Q,17R,16E",,6,archive/cells/cell_101.py,python_syntax_parses,"""""""Kaggle cell: consistency audit and separate 90-edge awesome-align baseline."
+102,code,17r2,15,2,archive/cells/cell_102.py,python_syntax_parses,from pathlib import Path
+103,code,17r2,16,1,archive/cells/cell_103.py,python_syntax_parses,from pathlib import Path
+104,code,17r2,17,1,archive/cells/cell_104.py,python_syntax_parses,from pathlib import Path
+105,code,"17S,17r2,17s,17r",4,1,archive/cells/cell_105.py,python_syntax_parses,"""""""Stage 17S: resumable development-only projection with verified private checkpoints."""""""
+106,code,,3,1,archive/cells/cell_106.py,python_syntax_parses,from pathlib import Path
+107,code,17s,5,1,archive/cells/cell_107.py,python_syntax_parses,from pathlib import Path
+108,code,17s,6,1,archive/cells/cell_108.py,python_syntax_parses,from pathlib import Path
+109,code,"17T,17r2,17s,17t",7,1,archive/cells/cell_109.py,python_syntax_parses,"""""""Stage 17T: development-only 90-edge diagnostic using the exact 16H rule."""""""
+110,code,17t,8,1,archive/cells/cell_110.py,python_syntax_parses,from pathlib import Path
+111,code,"17U,17t,17u",9,1,archive/cells/cell_111.py,python_syntax_parses,"""""""Stage 17U: reproduce 16Q and evaluate K-of-9 on development only."""""""
+112,code,17u,10,1,archive/cells/cell_112.py,python_syntax_parses,from pathlib import Path
+113,code,"17v,17s,17t,17u,17r2",12,1,archive/cells/cell_113.py,python_syntax_parses,"""""""One-run failure audit, pivot ablations, review packet, and private backup."""""""
+114,code,16d,13,1,archive/cells/cell_114.py,python_syntax_parses,from pathlib import Path
+115,code,"17v,17u,17t,17s,17w",14,1,archive/cells/cell_115.py,python_syntax_parses,"""""""Verify 17V; produce development draft, re-blinded packet, and private backup."""""""
+116,code,17w,15,1,archive/cells/cell_116.py,python_syntax_parses,from pathlib import Path
+117,code,"17T,17U,17V,17W",,0,archive/cells/cell_117.py,python_syntax_parses,from pathlib import Path
+118,code,,2,2,archive/cells/cell_118.py,python_syntax_parses,from pathlib import Path
+119,code,"17r2,17s",3,1,archive/cells/cell_119.py,python_syntax_parses,from pathlib import Path
+120,code,"17t,17u,17v,17w,17x",4,1,archive/cells/cell_120.py,python_syntax_parses,from pathlib import Path
+121,code,17x,5,1,archive/cells/cell_121.py,python_syntax_parses,from collections import defaultdict
+122,code,17x,6,1,archive/cells/cell_122.py,python_syntax_parses,from pathlib import Path
+123,code,"17t,17u,17v,17x,17w,17y",7,1,archive/cells/cell_123.py,python_syntax_parses,from pathlib import Path
+124,code,"17y,17x",8,1,archive/cells/cell_124.py,python_syntax_parses,from pathlib import Path
+125,code,"17Z,17z",9,1,archive/cells/cell_125.py,python_syntax_parses,"""""""Stage 17Z: audit proposal v2 against verified Kaggle artifacts."""""""
+126,code,17z,10,1,archive/cells/cell_126.py,python_syntax_parses,from pathlib import Path
+127,code,"17AA,17t,17u,17z,17aa",11,2,archive/cells/cell_127.py,python_syntax_parses,"""""""Stage 17AA: proposal alpha and per-edge entity-type audit; DEV only."""""""
+128,code,"17AA,17aa",12,1,archive/cells/cell_128.py,python_syntax_parses,"""""""Repair only the Stage 17AA private checkpoint upload."""""""
+129,code,"17AB,17t,17r2,17u,17aa,17ab",13,1,archive/cells/cell_129.py,python_syntax_parses,"""""""Stage 17AB: cross-fitted development-only weighted voting."""""""
+130,code,"17AC,17ab,17aa,17y,17ac",14,1,archive/cells/cell_130.py,python_syntax_parses,"""""""Stage 17AC: verify 17AB backup; audit strict-alpha H2 on DEV."""""""
+131,code,"17AD,17ac,17aa,17ad",15,1,archive/cells/cell_131.py,python_syntax_parses,"""""""Stage 17AD: private read-back and 90-edge MT quality audit."""""""
+132,code,"17AE,17aa,17ab,17ac,17ad",16,1,archive/cells/cell_132.py,python_syntax_parses,"""""""Stage 17AE: DEV statistical checks, synthesis and review form."""""""
+133,code,"17AF,17ae,17af",17,1,archive/cells/cell_133.py,python_syntax_parses,"""""""Stage 17AF: verify 17AE; prepare 90-edge marker translation inputs."""""""
+134,code,"17AG,17af,17ag",19,28,archive/cells/cell_134.py,python_syntax_parses,
+135,code,"17AH,17R2",21,0,archive/cells/cell_135.py,python_syntax_parses,# ================================================================
+136,code,"17AH,17R2",24,8,archive/cells/cell_136.py,python_syntax_parses,
+137,code,17AH,25,1,archive/cells/cell_137.py,python_syntax_parses,"""""""Stage 17AH repair and resume. Run as one Kaggle cell with GPU and Internet ON."""""""
+138,code,17AH,27,1,archive/cells/cell_138.py,python_syntax_parses,"""""""Recover the exact failed Stage 17AH cell, repair it, and resume its caches."""""""
+139,code,17AH,,8,archive/cells/cell_139.py,python_syntax_parses,"# Stage 17AH complete, self-contained repair. Paste this ENTIRE cell in Kaggle."
+140,code,"17AH,17af",4,2,archive/cells/cell_140.py,python_syntax_parses,# Stage 17AH restart / restore. Paste this whole cell into the SAME Kaggle notebook.
+141,code,17r2,2,1,archive/cells/cell_141.py,python_syntax_parses,from pathlib import Path
+142,code,"17AH,17ah,17af",5,1,archive/cells/cell_142.py,python_syntax_parses,# Stage 17AH private checkpoint recovery after R2 and AF restoration.
+143,code,17AH,6,40,archive/cells/cell_143.py,python_syntax_parses,"# Stage 17AH complete, self-contained repair. Paste this ENTIRE cell in Kaggle."
+144,code,"17AH,17ah,17af",7,1,archive/cells/cell_144.py,python_syntax_parses,"# BACK UP ALL 45,000 STAGE 17AH MARKED TRANSLATIONS NOW."
+145,code,17ah,8,2,archive/cells/cell_145.py,python_syntax_parses,"from IPython.display import FileLink, display"
+146,code,"17AH,17ah",9,1,archive/cells/cell_146.py,python_syntax_parses,# Stage 17AH: verify/retry nine PRIVATE ten-edge marked checkpoints.
+147,code,"17AH,17ah,17af",10,2,archive/cells/cell_147.py,python_syntax_parses,"# Stage 17AH: verify saved translations, repair GLiNER generator handling,"
+148,code,"17AH,17ah,17af",11,22,archive/cells/cell_148.py,python_syntax_parses,# Stage 17AH: corrected cache validation and resume.
+149,code,"17AI,17aa,17ab,17t,17u,17ai",14,1,archive/cells/cell_149.py,python_syntax_parses,"""""""Stage 17AI: proposal correction, directional DEV tests, and honest H1 gate."""""""
+150,code,17AI,13,1,archive/cells/cell_150.py,python_syntax_parses,"# Restore verified private inputs for Stage 17AI, then resume its prior cell."
+151,code,"17AJ,17AH,17ah,17aj",15,1,archive/cells/cell_151.py,python_syntax_parses,# Stage 17AJ: verify and privately back up all Stage 17AH outputs;
+152,code,"17AJ,17aj",16,1,archive/cells/cell_152.py,python_syntax_parses,# Stage 17AJ: rescue the two pending private checkpoints.
+153,code,"17AK,17ah,17aj,17ak",17,1,archive/cells/cell_153.py,python_syntax_parses,# Stage 17AK: marker failure mechanisms and matched-sentence DEV sensitivity.
+154,code,"17AL,17ah,17ai,17aj,17ak,17",18,1,archive/cells/cell_154.py,python_syntax_parses,"# Stage 17AL: verified development manuscript, tables and private checkpoint."
+155,code,"17AM,17AF,17af,17am",,11,archive/cells/cell_155.py,python_syntax_parses,# Stage 17AM. Paste this entire cell in Kaggle. GPU and Internet ON.
+156,code,"17AM,17af,17am",2,3,archive/cells/cell_156.py,python_syntax_parses,# RESTORE VERIFIED INPUTS FOR STAGE 17AM
+157,code,17AM,,0,archive/cells/cell_157.py,python_syntax_parses,# Stage 17AM — EasyProject translation and development evaluation
+158,code,,,0,archive/cells/cell_158.py,python_syntax_parses,

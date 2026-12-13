@@ -1,0 +1,14 @@
+# Observed imports, NOT a tested/pinned environment; review notebook setup cells.
+numpy
+scipy
+scikit-learn
+torch
+transformers
+huggingface-hub
+gliner
+requests
+tqdm
+packaging
+ipython
+sentencepiece
+# awesome-align and model-specific setup are preserved in the notebook.

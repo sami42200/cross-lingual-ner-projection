@@ -1,0 +1,19 @@
+{
+  "source_notebook_sha256": "1da983e01e83a2789ea4becd2eb251402fb0dbcdf665ed0b8fec2a70eb83ce8c",
+  "source_cells": 158,
+  "saved_output_objects": 1544,
+  "source_code_cells": 158,
+  "sanitization_matches": [],
+  "handling": "Common token and signed-query patterns scanned; no credentials intentionally included. Not a proof that arbitrary secrets do not exist.",
+  "original_research_executed": false,
+  "aggregate_tables": "parsed saved stdout only",
+  "private_remote_retrieval": false,
+  "missing_artifacts": [
+    "full prediction CSVs",
+    "translation/alignment caches",
+    "checkpoint archives",
+    "model weights",
+    "independent human labels",
+    "final EasyProject results"
+  ]
+}
